@@ -4,12 +4,16 @@ VisionTrack suit un marqueur ArUco avec une webcam et estime sa position en 3D. 
 
 ## Démonstration
 
-[![Aperçu du suivi 3D](docs/assets/suivi-3d-marqueur.png)](docs/assets/demo-visiontrack.mp4)
+https://github.com/user-attachments/assets/862aa108-a42f-4514-9b7b-6a301e5fe039
 
-[Voir la vidéo de démonstration — 54 s](docs/assets/demo-visiontrack.mp4)
+Vidéo de 54 s · [Télécharger le MP4](docs/assets/demo-visiontrack.mp4)
 
 <details>
 <summary>Captures et résultats des essais</summary>
+
+**Suivi 3D et distance à la caméra**
+
+![Suivi 3D du marqueur](docs/assets/suivi-3d-marqueur.png)
 
 **Orientation du marqueur**
 
