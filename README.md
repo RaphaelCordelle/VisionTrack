@@ -10,7 +10,6 @@ Projet développé en C++ avec OpenCV.
 
 [Vidéo de démonstration (54 s)](docs/assets/demo-visiontrack.mp4)
 
-\<details> \<summary>Captures d'écran\</summary>
 
 **Suivi 3D du marqueur**
 
@@ -28,7 +27,6 @@ Projet développé en C++ avec OpenCV.
 
 
 
-\</details>
 
 ## Résultats
 
